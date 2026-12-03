@@ -1,0 +1,12 @@
+# Build outputs
+bin/
+*.hl
+
+# Raw source archives (extracted runtime sheets are tracked in res/sprites/)
+Male_spritesheet_all.png
+Split animations.zip
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/

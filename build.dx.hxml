@@ -1,0 +1,7 @@
+-cp src
+-lib heaps
+-lib hldx
+-main Boot
+-hl bin/strike_protocol_dx.hl
+-D windowSize=1280x720
+-D windowTitle=STRIKE PROTOCOL (Heaps.io)
